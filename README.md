@@ -50,6 +50,6 @@ Support RDGMFEQ equation generation
 
 The dependency extraction and graph generation foundation originates from:
 
-patrik-cihal/lean-graph
+patrik-cihal/lean-graph [https://github.com/patrik-cihal/lean-graph]
 
 This repository builds upon that work and explores the transformation of Lean artifacts into relational algebraic and dynamic representations.
