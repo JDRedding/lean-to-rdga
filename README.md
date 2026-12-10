@@ -1,30 +1,55 @@
-# Lean Graph
+# lean-to-rdga
 
-Interactive visualization of dependencies for any theorem/definitions in your Lean project.
+A Lean 4 relational extraction and projection system.
 
+Originally forked from:
 
-![Fermat last theorem four](fermat-last-theorem-4-example.png)
+patrik-cihal/lean-graph [https://github.com/patrik-cihal/lean-graph]
 
-## How to use
+which provides dependency extraction and graph generation for Lean 4 definitions and theorems.
 
-### Run in your browser: [patrik-cihal.github.io/lean-graph](https://patrik-cihal.github.io/lean-graph/)
+This project extends that foundation toward:
 
-### Run locally
-1. Get [Rustup](https://rustup.rs/)
-2. Install `Lean Graph` by executing this command in your terminal: ```cargo install --git "https://github.com/patrik-cihal/lean-graph"```
-3. Run `Lean Graph` from the terminmal under the name `lean-graph`
+```text
+Lean
+   ↓
+RSE-1
+   ↓
+RSE-2.1
+   ↓
+RDGA
+   ↓
+SID
+   ↓
+PED
+   ↓
+Q
+   ↓
+Γ
+   ↓
+MFE
+```
 
-### Extracting graph from `.lean` files
-1. Copy the `DependencyExtractor.lean` into your project folder (either from GitHub, or download it in the web app)
-2. In the top of the file import the files where are the theorems/definitions you want to extract the graph for
-3. In the bottom of the file there is an #eval line where you can specify your own custom theorem/definition name
-4. Uncomment that same line to get the `.json` file
+## Current Goals
 
-## What's next
+```text
+Extract relational structure
 
-### Additional features
-- After clicking on node, allow for seeing the documentation
-- Lazy loading of depending nodes
-- Option to visualize any Mathlib constant, without the need of running script locally
+Generate Relational Skeletons
 
-If you want to see these features, any contribution is welcome.
+Export RSE-2.1
+
+Construct RDGA
+
+Project to SID/PED
+
+Support RDGMFEQ equation generation
+```
+
+## Attribution
+
+The dependency extraction and graph generation foundation originates from:
+
+patrik-cihal/lean-graph
+
+This repository builds upon that work and explores the transformation of Lean artifacts into relational algebraic and dynamic representations.
